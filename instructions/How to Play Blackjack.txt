@@ -1,0 +1,28 @@
+How to Play Blackjack
+
+Goal -> Get closer to 21 than the dealer without going over 21.
+
+Lose Cases
+- Dealer gets closer to 21 than you.
+- You go over 21.
+
+Card values
+- 2-10 -> face value
+- J, Q, K -> 10 points
+- A -> 1 or 11
+
+Natural Blackjack
+A + (10 or J or Q or K)
+
+Payout
+3 to 2 or 150%
+
+Actions
+- Hitting
+- Standing
+- Splitting
+- Doubling Down
+
+Notes:
+- Casino wins 2% over average gambler at Blackjack. (similar to slots)
+- Perfect Strategy reduces that to 0.5%
